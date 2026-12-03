@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gravwell provides a security data platform that ingests, stores, and analyzes massive volumes of raw log, metric, and event data. Unlike traditional SIEMs, Gravwell retains data in its original format, offering flexible, high‑performance search and analytics for security, IT, and operational use cases. The platform emphasizes transparency, scalability, and a predictable pricing model, enabling organizations to collect and interrogate data without restrictive schemas or per‑byte charges.
+Gravwell provides a security data platform that ingests, stores, and analyzes massive volumes of log and event data in real time. It offers both self‑hosted and cloud‑hosted deployments, enabling organizations to replace traditional SIEM solutions with a flexible, searchable data lake. The platform supports powerful query capabilities, visualizations, and integrations for threat detection, incident response, and compliance reporting.
 
-**Areas:** Security Data Platform · SIEM Alternative · Threat Hunting · Enterprise Security · Data Lake
+**Areas:** Security · Data Platform · SIEM Alternative · Log Management · Real-time Analytics
 
 ## Gravwell on APIs.io
 
@@ -96,7 +96,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.gravwell.io/)
 - [Documentation](https://docs.gravwell.io/)
-- [Getting started](https://docs.gravwell.io/quickstart/checklist.html)
+- [Getting started](https://docs.gravwell.io/quickstart/quickstart.html)
 - [API reference](https://docs.gravwell.io/api/api.html)
 - [Pricing](https://www.gravwell.io/pricing)
 - [Support](https://help.gravwell.io/support/home)
